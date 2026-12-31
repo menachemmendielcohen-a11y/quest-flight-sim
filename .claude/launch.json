@@ -1,0 +1,4 @@
+{ "version": "0.0.1", "configurations": [
+  { "name": "flight", "runtimeExecutable": "node", "runtimeArgs": ["server.mjs"], "port": 8080 },
+  { "name": "flight-xr-test", "runtimeExecutable": "node", "runtimeArgs": ["dev/serve.mjs"], "port": 8099 }
+] }
